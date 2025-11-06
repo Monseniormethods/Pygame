@@ -39,3 +39,7 @@ args = "python main.py"
 
 [workflows.workflow.metadata]
 outputType = "vnc"
+
+[deployment]
+deploymentTarget = "vm"
+run = ["python", "main.py"]
