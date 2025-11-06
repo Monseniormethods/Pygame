@@ -41,5 +41,6 @@ args = "python main.py"
 outputType = "vnc"
 
 [deployment]
-deploymentTarget = "vm"
+deploymentTarget = "gce"
 run = ["python", "main.py"]
+ignorePorts = true
